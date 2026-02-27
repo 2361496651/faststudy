@@ -1,0 +1,15 @@
+
+注意项：
+修改版本号
+将代码提交到远端
+Gem 要求必须启用多因素认证（MFA），才能推送新版本, 直接rake release后会提示输入opt,在authenticator app中查看后输入即可。
+
+
+bundle install
+rake install
+rake release
+bundle install：安装插件开发所需的所有依赖。
+
+rake install：在本地构建并安装这个 gem，方便你进行最后的本地测试。
+
+rake release：执行真正的发布操作。它会自动创建一个 git 标签，将构建好的 gem 包推送到 RubyGems.org，并推送到你的 GitHub 仓库。

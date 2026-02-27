@@ -194,3 +194,5 @@ Bundler/OrderedGems:
 Gemspec/DevelopmentDependencies:
   Enabled: true
   EnforcedStyle: Gemfile
+Style/MixinUsage:
+  Enabled: false

@@ -1,0 +1,20 @@
+{
+    "configurations": [{
+        // 使用 bundle exec 的替代方案（推荐）
+        "type": "rdbg",
+        "name": "Debug Fastlane Lane (with bundle exec)",
+        "request": "launch",
+        // 指向你的 bundle 可执行文件
+        // invoke fastlane via bundle so that the Fastfile is processed by
+        // the fastlane executable (not Ruby directly).  This avoids the
+        // `undefined method 'lane'` problem and matches how users normally
+        // run lanes.
+        "script": "bundle",
+        // args are passed to `bundle exec`.
+        "args": ["exec", "fastlane", "test"],
+        "cwd": "${workspaceFolder}",
+        "stopOnEntry": false,
+        "console": "internalConsole"
+        }
+    ]
+}

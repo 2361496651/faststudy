@@ -6,6 +6,7 @@ module Fastlane
     class FaststudyAction < Action
       def self.run(params)
         UI.message("The faststudy plugin is working!")
+        Fastlane::Helper::FaststudyHelper.show_message
       end
 
       def self.description
