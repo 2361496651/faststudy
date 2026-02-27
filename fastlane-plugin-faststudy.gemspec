@@ -9,7 +9,7 @@ Gem::Specification.new do |spec|
   spec.email         = 'zengchunjun@changzhi.top'
 
   spec.summary       = 'study test'
-  # spec.homepage      = "https://github.com/<GITHUB_USERNAME>/fastlane-plugin-faststudy"
+  spec.homepage      = "https://github.com/2361496651/faststudy"
   spec.license       = "MIT"
 
   spec.files         = Dir["lib/**/*"] + %w(README.md LICENSE)
@@ -17,8 +17,8 @@ Gem::Specification.new do |spec|
   spec.metadata['rubygems_mfa_required'] = 'true'
   spec.required_ruby_version = '>= 2.6'
 
-  # Don't add a dependency to fastlane or fastlane_re
-  # since this would cause a circular dependency
-
-  # spec.add_dependency 'your-dependency', '~> 1.0.0'
+  spec.add_dependency 'fastlane-plugin-pgyer', '~> 0.3.2'
+  spec.add_dependency 'fastlane-plugin-versioning', '~> 0.7.1'
+  spec.add_dependency 'fastlane-plugin-fir_cli', '~> 2.0.21'
+  spec.add_dependency 'fastlane-plugin-sentry', '~> 1.36.0'
 end
