@@ -1,4 +1,5 @@
 require 'fastlane/action'
+require 'fastlane_core'
 require_relative '../helper/faststudy_helper'
 
 module Fastlane
@@ -7,6 +8,7 @@ module Fastlane
       def self.run(params)
         UI.message("The faststudy plugin is working!")
         Fastlane::Helper::FaststudyHelper.show_message
+        other_action.sentry_upload_dsym()
       end
 
       def self.description

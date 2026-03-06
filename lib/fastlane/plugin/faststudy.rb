@@ -14,3 +14,5 @@ end
 Fastlane::Faststudy.all_classes.each do |current|
   require current
 end
+# Global configuration for Environment
+# Environment = Fastlane::Helper::Environment

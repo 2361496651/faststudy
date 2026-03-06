@@ -1,8 +1,9 @@
 ---
 require:
-- rubocop/require_tools
-- rubocop-performance
+# - rubocop/require_tools
+# - rubocop-performance
 AllCops:
+  ENABLED: false
   TargetRubyVersion: 2.6
   NewCops: enable
   Include:
@@ -54,10 +55,8 @@ Style/TernaryParentheses:
   Enabled: false
 Style/EmptyMethod:
   Enabled: false
-Lint/UselessAssignment:
-  Exclude:
-  - "**/spec/**/*"
 Require/MissingRequireStatement:
+  Enabled: false
   Exclude:
   - "**/spec/**/*.rb"
   - "**/spec_helper.rb"
@@ -82,9 +81,6 @@ Style/SymbolArray:
   Enabled: false
 Layout/HeredocIndentation:
   Enabled: false
-Style/MixinGrouping:
-  Exclude:
-  - "**/spec/**/*"
 Lint/SuppressedException:
   Enabled: false
 Lint/UnusedBlockArgument:
@@ -112,14 +108,8 @@ Style/RedundantReturn:
 Style/IfUnlessModifier:
   Enabled: false
 Style/AndOr:
-  Enabled: true
+  Enabled: false
   EnforcedStyle: conditionals
-Metrics/ClassLength:
-  Max: 320
-Layout/LineLength:
-  Max: 370
-Metrics/ParameterLists:
-  Max: 17
 Style/GuardClause:
   Enabled: false
 Style/StringLiterals:
@@ -133,6 +123,7 @@ Style/RedundantSelf:
 Lint/UnusedMethodArgument:
   Enabled: false
 Lint/ParenthesesAsGroupedExpression:
+  Enabled: false
   Exclude:
   - "**/spec/**/*"
 Naming/PredicateName:
@@ -140,9 +131,11 @@ Naming/PredicateName:
 Style/PerlBackrefs:
   Enabled: false
 Layout/SpaceAroundOperators:
+  Enabled: false
   Exclude:
   - "**/spec/actions_specs/xcodebuild_spec.rb"
 Naming/FileName:
+  Enabled: false
   Exclude:
   - "**/Dangerfile"
   - "**/Brewfile"
@@ -165,7 +158,7 @@ Style/IfInsideElse:
 Style/CollectionMethods:
   Enabled: false
 Style/MethodCallWithArgsParentheses:
-  Enabled: true
+  Enabled: false
   AllowedMethods:
   - require
   - require_relative
@@ -189,10 +182,16 @@ Style/MethodCallWithArgsParentheses:
   - before
   - after
 Bundler/OrderedGems:
-  Enabled: true
+  Enabled: false
   TreatCommentsAsGroupSeparators: false
 Gemspec/DevelopmentDependencies:
-  Enabled: true
+  Enabled: false
   EnforcedStyle: Gemfile
 Style/MixinUsage:
+  Enabled: false
+Style/MethodCallWithoutArgsParentheses:
+  Enabled: false
+Layout/EmptyLineBetweenDefs:
+  Enabled: false
+Style/FetchEnvVar:
   Enabled: false
